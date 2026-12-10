@@ -23,3 +23,9 @@ artifact GitHub Pages-re kerül.
 A repository beállításainál a **Settings → Pages → Build and deployment** résznél
 válassza a **GitHub Actions** forrását. A workflow első sikeres futása után a
 telepített alkalmazás URL-je a workflow `deploy` lépésének környezetében jelenik meg.
+
+## Dokumentáció
+
+A részletes projektleírás, az architektúra, a tesztelés, a CI/CD folyamat és a
+telepítés részletes útmutatója a [docs/DOKUMENTACIO.md](docs/DOKUMENTACIO.md)
+fájlban található.
