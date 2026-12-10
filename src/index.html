@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Egyszerű DevOps feladatkezelő mini alkalmazás">
+    <title>DevOps Taskboard</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">CI/CD sandbox projekt</p>
+        <h1>DevOps Taskboard</h1>
+        <p>Egyszerű feladatkezelő automatikus builddel és telepítéssel.</p>
+      </header>
+
+      <form id="task-form" class="task-form">
+        <label for="task-title">Új feladat</label>
+        <div class="task-form__row">
+          <input id="task-title" name="title" maxlength="100" placeholder="Pl. Pipeline ellenőrzése" required>
+          <button type="submit">Hozzáadás</button>
+        </div>
+      </form>
+
+      <section aria-labelledby="tasks-heading">
+        <div class="toolbar">
+          <h2 id="tasks-heading">Feladatok</h2>
+          <div class="filters" aria-label="Feladatok szűrése">
+            <button class="filter filter--active" type="button" data-filter="all">Mind</button>
+            <button class="filter" type="button" data-filter="active">Nyitott</button>
+            <button class="filter" type="button" data-filter="completed">Kész</button>
+          </div>
+        </div>
+        <p id="status" class="status" aria-live="polite"></p>
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
